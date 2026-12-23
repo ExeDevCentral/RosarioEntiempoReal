@@ -49,4 +49,4 @@ npm run dev
 
 <!-- ExeDevCentral Audit & Quality Stamp: 2026-11-14 (Phase 10/10) -->
 
-_Última revisión: 2026-12-22 07:03 ART_
+_Última revisión: 2026-12-23 04:30 ART_
